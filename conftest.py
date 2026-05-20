@@ -23,8 +23,8 @@ def log_runtime(message: str):
 
 def pytest_configure(config):
     # This adds a custom 'Environment' section to your Allure Dashboard
-    report.title = "FA88 Automation Report"
-    report.base_url = "https://v.fa88.tv/"
+    report.title = "TOP88 Automation Report"
+    report.base_url = "https://play.top88.in/"
     report.username = "Mathisha"
     report.browser_name = "Chrome"
     report.captcha_mode = "Manual"
