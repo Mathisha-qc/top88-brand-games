@@ -15,7 +15,7 @@ def login_and_clear_popups(driver, username="Mathisha2", password="Ma1234", capt
     ws = WSEngine(driver, login_pg.log_step)
     
     with allure.step("Open website"):
-      driver.get("https://play.top88.in/")
+      driver.get("https://play.top88.vc/")
       
       
 
